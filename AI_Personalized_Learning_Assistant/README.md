@@ -1,67 +1,67 @@
-# LearnMate AI – Personalized Learning Assistant 🎓
 
-**A Lenovo Leap NextGen Scholar Capstone Project**
+# LearnMate AI – Personalized Learning Assistant
 
-An AI-powered learning assistant designed to make education more accessible, interactive and personalized.
+An AI-powered personalized learning platform designed to make education more interactive, accessible, and engaging.
 
-**Domain:** Artificial Intelligence & Natural Language Processing  
-**Technology:** Python, Flask, HTML, CSS, JavaScript  
-**SDG Alignment:** United Nations Sustainable Development Goal 4 – Quality Education
+## About the Project
 
----
+LearnMate AI helps students learn concepts, explore educational resources, practice quizzes, organize study goals, and track their learning progress through a single platform.
 
-## 📌 Project Overview
+The project supports **SDG 4: Quality Education** by promoting accessible and personalized learning.
 
-LearnMate AI is a web-based Personalized Learning Assistant that helps students access learning support through an interactive chatbot.
+## Features
 
-The application uses Natural Language Processing (NLP) techniques to understand student questions and identify the most relevant answers from a predefined knowledge base. It also provides topic-based learning resources and study tips.
+### 1. AI Chatbot
+- Answers student questions.
+- Provides educational explanations.
+- Uses similarity-based matching to find relevant answers.
 
-The goal is to create a simple, accessible and student-friendly learning experience.
+### 2. Topic Recommendations
+- Recommends learning resources.
+- Organizes resources by subject and topic.
 
-## 🎯 Problem Statement
+### 3. Student Dashboard
+- Tracks questions asked.
+- Displays quiz attempts.
+- Tracks completed study tasks.
+- Shows topics explored and focus sessions.
 
-Students often face difficulties finding relevant learning resources, getting quick answers to academic questions and following a structured learning approach.
+### 4. Interactive Quiz System
+- Topic-wise multiple-choice questions.
+- Instant feedback.
+- Displays scores and correct answers.
 
-LearnMate AI aims to address these challenges through an interactive platform that provides accessible learning assistance and personalized educational support.
+### 5. Personalized Study Planner
+- Add study tasks and goals.
+- Mark tasks as completed.
+- Delete tasks when no longer needed.
 
-## 🎯 Project Objectives
+### 6. Digital Flashcards
+- Revise important concepts.
+- Flip cards to reveal answers.
+- Navigate between flashcards.
 
-- Make learning support easily accessible to students.
-- Provide relevant answers to student queries.
-- Recommend topic-based learning resources.
-- Encourage independent and self-paced learning.
-- Demonstrate practical applications of AI and NLP in education.
+### 7. Focus Timer
+- 25-minute focus sessions.
+- 5-minute break sessions.
+- Tracks completed focus sessions.
 
-## ✨ Key Features
+### 8. Learning Analytics
+- Displays quiz performance.
+- Shows recent quiz results.
+- Tracks daily learning activity.
 
-- **Interactive AI Chatbot:** Allows students to ask questions through a simple interface.
-- **NLP-Based Question Matching:** Uses TF-IDF vectorization and cosine similarity to identify relevant FAQ answers.
-- **Learning Resource Recommendations:** Suggests resources based on selected topics.
-- **Study Tips:** Provides useful guidance to support effective learning.
-- **Responsive Interface:** Offers a student-friendly dashboard.
+## Technologies Used
 
-## 🛠️ Technologies Used
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- SQLite
+- Git and GitHub
 
-| Technology | Purpose |
-|---|---|
-| Python | Backend programming |
-| Flask | Web application framework |
-| NLP | Text processing and question matching |
-| HTML | Web page structure |
-| CSS | Styling and layout |
-| JavaScript | Frontend interactions |
-
-## 🧠 How the AI/NLP Matching Works
-
-1. The application stores predefined questions and answers in an FAQ knowledge base.
-2. TF-IDF converts the questions into numerical vectors.
-3. The student's question is compared with existing FAQ questions.
-4. Cosine similarity measures how closely the questions match.
-5. The application returns the closest relevant answer when the similarity score meets the configured threshold.
-
-*Note: This project uses lightweight NLP-based text matching rather than a large language model.*
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 AI_Personalized_Learning_Assistant/
@@ -69,6 +69,7 @@ AI_Personalized_Learning_Assistant/
 ├── app.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 │
 ├── templates/
 │   └── index.html
@@ -80,73 +81,60 @@ AI_Personalized_Learning_Assistant/
 └── screenshots/
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
-### Prerequisites
-
-- Python 3.9 or newer
-- Visual Studio Code (recommended)
-- Git (optional)
-
-### Steps to Run
-
-**1. Clone the repository**
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/charubiriya/capstoneLenovo.git
 ```
 
-**2. Navigate to the project folder**
+2. Open the project folder:
 
 ```bash
 cd capstoneLenovo/AI_Personalized_Learning_Assistant
 ```
 
-**3. Install dependencies**
+3. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**4. Run the application**
+4. Run the application:
 
 ```bash
 python app.py
 ```
 
-**5. Open in your browser**
+5. Open your browser and visit:
 
 ```text
 http://127.0.0.1:5000
 ```
 
-## 📸 Application Screenshots
+## Database
 
-Screenshots of the working application will be added here.
+The application uses SQLite to store:
+- Chat history
+- Quiz results
+- Study planner tasks
+- Focus session records
 
-<!-- Add screenshots here after uploading them to the GitHub repository. -->
+The database is created automatically when the application starts.
 
-## 🌍 Sustainable Development Goal 4 – Quality Education
+## Purpose
 
-LearnMate AI aligns with **UN SDG 4: Quality Education**, which focuses on ensuring inclusive and equitable quality education and promoting lifelong learning opportunities for all.
+The goal of LearnMate AI is to provide students with a simple, interactive, and personalized learning environment that supports independent learning and better study habits.
 
-The project explores how AI-based learning support can help students access educational information and develop independent learning habits.
+## Future Scope
 
-## 🚀 Future Enhancements
+- User registration and login
+- More quiz questions and subjects
+- Advanced AI-powered recommendations
+- Personalized learning paths
+- Cloud database integration
 
-- Expand the FAQ knowledge base.
-- Support multiple languages.
-- Add student progress tracking.
-- Integrate more educational resources.
-- Explore advanced AI models for improved question understanding.
+## Author
 
-## 👩‍💻 Project Information
-
-**Project Name:** LearnMate AI – Personalized Learning Assistant  
-**Program:** Lenovo Leap NextGen Scholar  
-**Project Type:** AI Capstone Project  
-**SDG:** Goal 4 – Quality Education
-
----
-
-*Developed as part of the Lenovo Leap NextGen Scholar Capstone Project.*
+Developed as an AI Capstone Project.
