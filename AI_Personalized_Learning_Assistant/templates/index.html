@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnMate AI | Personalized Learning Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="logo">L</span><div><b>LearnMate AI</b><small>Personalized Learning Assistant</small></div></div><span class="tag">SDG 4 · Quality Education</span></header>
+<main class="layout">
+  <section class="welcome"><div><p class="eyebrow">YOUR LEARNING COMPANION</p><h1>Learn something<br><span>new every day.</span></h1><p>Ask questions, explore topics and get learning suggestions tailored to your interests.</p></div><div class="welcome-art">✦</div></section>
+  <section class="stats"><div class="stat"><small>Learning mode</small><b>AI Tutor</b></div><div class="stat"><small>Knowledge areas</small><b>4 topics</b></div><div class="stat"><small>Available anytime</small><b>24 / 7</b></div></section>
+  <div class="content">
+    <section class="panel chat-panel"><div class="panel-head"><div><h2>Ask LearnMate</h2><p>Ask a question in your own words.</p></div><span class="online">● Online</span></div>
+      <div id="chat" class="chat"><div class="bubble bot"><b>LearnMate</b><p>Hi! I'm your learning assistant. Ask me about AI, Python, databases, science or study skills.</p></div></div>
+      <form id="ask-form"><input id="question" autocomplete="off" placeholder="e.g. What is machine learning?" required><button type="submit">Ask ↗</button></form>
+      <p class="hint">Tip: Try asking “Explain natural language processing”.</p>
+    </section>
+    <section class="panel resources"><div class="panel-head"><div><h2>Explore learning</h2><p>Choose an area to get study recommendations.</p></div></div>
+      <label for="topic">Learning topic</label><select id="topic"><option>AI & Technology</option><option>Programming</option><option>Science</option><option>Study Skills</option></select>
+      <button id="recommend-btn" class="secondary">Get recommendations</button><div id="resource-list" class="resource-list"><div class="resource">✧ <span>Introduction to Artificial Intelligence</span></div><div class="resource">✧ <span>Machine Learning Basics</span></div><div class="resource">✧ <span>Natural Language Processing</span></div></div>
+      <div class="note"><b>Study tip</b><p>Break a large topic into smaller goals. Review what you learned at the end of each session.</p></div>
+    </section>
+  </div>
+  <footer>LearnMate AI · Student capstone prototype · Sustainable Development Goal 4</footer>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
